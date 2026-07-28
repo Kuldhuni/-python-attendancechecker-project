@@ -8,6 +8,7 @@ Original file is located at
 """
 
 St_name=input("Enter the name :")
+st_course=input("Enter student’s course")
 total_class_held=int(input("Enter the number of class"))
 class_attened=int(input("Enter the class you've attened :"))
 
